@@ -1,0 +1,1 @@
+Packages Python nécessaires (FastAPI, scikit-learn, pandas…)
