@@ -1,0 +1,3 @@
+Le modèle IA final exporté
+
+Chargé par l’API pour faire des prédictions
